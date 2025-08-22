@@ -1,0 +1,233 @@
+{
+  "nombre": "Ecuador",
+  "regiones": [
+    {
+      "nombre": "Costa",
+      "provincias": [
+        {
+          "nombre": "Guayas",
+          "capital": "Guayaquil",
+          "cantones": [
+            {"nombre": "Guayaquil", "parroquias": ["Tarqui", "Ximena", "Urbina Jado", "Letamendi", "Febres Cordero", "Pascuales", "Juan Gómez Rendón", "Posorja"]},
+            {"nombre": "Daule", "parroquias": ["Daule", "Banife", "La Aurora"]},
+            {"nombre": "Samborondón", "parroquias": ["Samborondón", "La Puntilla", "Tarifa"]},
+            {"nombre": "Durán", "parroquias": ["Eloy Alfaro", "El Recreo"]},
+            {"nombre": "Milagro", "parroquias": ["Milagro", "Chobo"]},
+            {"nombre": "Salitre", "parroquias": ["Salitre", "General Vernaza"]}
+          ]
+        },
+        {
+          "nombre": "Manabí",
+          "capital": "Portoviejo",
+          "cantones": [
+            {"nombre": "Portoviejo", "parroquias": ["Portoviejo", "San Plácido", "Pueblo Nuevo", "Andrés de Vera"]},
+            {"nombre": "Manta", "parroquias": ["Manta", "Tarqui", "Eloy Alfaro"]},
+            {"nombre": "Chone", "parroquias": ["Chone", "Canuto", "Ricaurte"]},
+            {"nombre": "Montecristi", "parroquias": ["Montecristi", "La Pila"]}
+          ]
+        },
+        {
+          "nombre": "El Oro",
+          "capital": "Machala",
+          "cantones": [
+            {"nombre": "Machala", "parroquias": ["Machala", "Puerto Bolívar", "El Cambio"]},
+            {"nombre": "Pasaje", "parroquias": ["Pasaje", "Buenavista"]},
+            {"nombre": "Santa Rosa", "parroquias": ["Santa Rosa", "Puerto Jelí"]}
+          ]
+        },
+        {
+          "nombre": "Esmeraldas",
+          "capital": "Esmeraldas",
+          "cantones": [
+            {"nombre": "Esmeraldas", "parroquias": ["Esmeraldas", "Tachina"]},
+            {"nombre": "San Lorenzo", "parroquias": ["San Lorenzo", "Ancon"]},
+            {"nombre": "Atacames", "parroquias": ["Atacames", "Sua"]}
+          ]
+        },
+        {
+          "nombre": "Los Ríos",
+          "capital": "Babahoyo",
+          "cantones": [
+            {"nombre": "Babahoyo", "parroquias": ["Babahoyo", "Pimocha"]},
+            {"nombre": "Quevedo", "parroquias": ["Quevedo", "San Camilo", "San Cristóbal"]},
+            {"nombre": "Vinces", "parroquias": ["Vinces", "Balzar"]}
+          ]
+        },
+        {
+          "nombre": "Santa Elena",
+          "capital": "Santa Elena",
+          "cantones": [
+            {"nombre": "Santa Elena", "parroquias": ["Santa Elena", "Atahualpa"]},
+            {"nombre": "Salinas", "parroquias": ["Salinas", "Anconcito"]},
+            {"nombre": "La Libertad", "parroquias": ["La Libertad", "José de Ancon"]}
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Sierra",
+      "provincias": [
+        {
+          "nombre": "Pichincha",
+          "capital": "Quito",
+          "cantones": [
+            {"nombre": "Quito", "parroquias": ["Centro Histórico", "La Mariscal", "Quitumbe", "Calderón", "Conocoto", "Cumbayá"]},
+            {"nombre": "Cayambe", "parroquias": ["Cayambe", "Ayora"]},
+            {"nombre": "Rumiñahui", "parroquias": ["Sangolquí", "Cotogchoa"]},
+            {"nombre": "Machachi", "parroquias": ["Aloasí", "El Chaupi"]}
+          ]
+        },
+        {
+          "nombre": "Azuay",
+          "capital": "Cuenca",
+          "cantones": [
+            {"nombre": "Cuenca", "parroquias": ["El Sagrario", "San Blas", "Yanuncay", "Monay", "Baños"]},
+            {"nombre": "Gualaceo", "parroquias": ["Gualaceo", "San Juan"]},
+            {"nombre": "Paute", "parroquias": ["Paute", "Chican"]}
+          ]
+        },
+        {
+          "nombre": "Loja",
+          "capital": "Loja",
+          "cantones": [
+            {"nombre": "Loja", "parroquias": ["Loja", "Vilcabamba", "Malacatos"]},
+            {"nombre": "Catamayo", "parroquias": ["Catamayo", "San Pedro"]},
+            {"nombre": "Saraguro", "parroquias": ["Saraguro", "San Pablo de Tenta"]}
+          ]
+        },
+        {
+          "nombre": "Carchi",
+          "capital": "Tulcán",
+          "cantones": [
+            {"nombre": "Tulcán", "parroquias": ["Tulcán", "Julio Andrade"]},
+            {"nombre": "Montúfar", "parroquias": ["San Gabriel", "Cristóbal Colón"]}
+          ]
+        },
+        {
+          "nombre": "Imbabura",
+          "capital": "Ibarra",
+          "cantones": [
+            {"nombre": "Ibarra", "parroquias": ["Ibarra", "San Antonio de Ibarra"]},
+            {"nombre": "Otavalo", "parroquias": ["Otavalo", "San Pablo del Lago"]},
+            {"nombre": "Cotacachi", "parroquias": ["Cotacachi", "Quiroga"]}
+          ]
+        },
+        {
+          "nombre": "Cotopaxi",
+          "capital": "Latacunga",
+          "cantones": [
+            {"nombre": "Latacunga", "parroquias": ["Latacunga", "La Matriz", "Eloy Alfaro"]},
+            {"nombre": "La Maná", "parroquias": ["La Maná", "El Carmen"]}
+          ]
+        },
+        {
+          "nombre": "Tungurahua",
+          "capital": "Ambato",
+          "cantones": [
+            {"nombre": "Ambato", "parroquias": ["Ambato", "Izamba", "Píllaro"]},
+            {"nombre": "Baños de Agua Santa", "parroquias": ["Baños", "Río Verde"]}
+          ]
+        },
+        {
+          "nombre": "Bolívar",
+          "capital": "Guaranda",
+          "cantones": [
+            {"nombre": "Guaranda", "parroquias": ["Guaranda", "San Lorenzo"]},
+            {"nombre": "San Miguel", "parroquias": ["San Miguel", "Balsapamba"]}
+          ]
+        },
+        {
+          "nombre": "Cañar",
+          "capital": "Azogues",
+          "cantones": [
+            {"nombre": "Azogues", "parroquias": ["Azogues", "Cojitambo"]},
+            {"nombre": "La Troncal", "parroquias": ["La Troncal", "Pancho Negro"]}
+          ]
+        },
+        {
+          "nombre": "Chimborazo",
+          "capital": "Riobamba",
+          "cantones": [
+            {"nombre": "Riobamba", "parroquias": ["Riobamba", "Veloz", "Lizarzaburu"]},
+            {"nombre": "Colta", "parroquias": ["Cajabamba", "Sicalpa"]}
+          ]
+        },
+        {
+          "nombre": "Santo Domingo de los Tsáchilas",
+          "capital": "Santo Domingo",
+          "cantones": [
+            {"nombre": "Santo Domingo", "parroquias": ["Santo Domingo", "La Concordia"]},
+            {"nombre": "La Concordia", "parroquias": ["La Concordia", "Plan Piloto"]}
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Amazonía",
+      "provincias": [
+        {
+          "nombre": "Napo",
+          "capital": "Tena",
+          "cantones": [
+            {"nombre": "Tena", "parroquias": ["Tena", "Ahuano", "Pano"]},
+            {"nombre": "Archidona", "parroquias": ["Archidona", "Cotundo"]}
+          ]
+        },
+        {
+          "nombre": "Pastaza",
+          "capital": "Puyo",
+          "cantones": [
+            {"nombre": "Puyo", "parroquias": ["Puyo", "Tarqui", "Canelos"]},
+            {"nombre": "Mera", "parroquias": ["Mera", "Shell"]}
+          ]
+        },
+        {
+          "nombre": "Morona Santiago",
+          "capital": "Macas",
+          "cantones": [
+            {"nombre": "Morona", "parroquias": ["Macas", "General Proaño"]},
+            {"nombre": "Sucúa", "parroquias": ["Sucúa", "Asunción"]}
+          ]
+        },
+        {
+          "nombre": "Orellana",
+          "capital": "Francisco de Orellana",
+          "cantones": [
+            {"nombre": "Francisco de Orellana", "parroquias": ["El Coca", "Dayuma"]},
+            {"nombre": "Aguarico", "parroquias": ["Tiputini", "Nuevo Rocafuerte"]}
+          ]
+        },
+        {
+          "nombre": "Sucumbíos",
+          "capital": "Nueva Loja",
+          "cantones": [
+            {"nombre": "Lago Agrio", "parroquias": ["Nueva Loja", "General Farfán"]},
+            {"nombre": "Gonzalo Pizarro", "parroquias": ["Lumbaquí", "Reventador"]}
+          ]
+        },
+        {
+          "nombre": "Zamora Chinchipe",
+          "capital": "Zamora",
+          "cantones": [
+            {"nombre": "Zamora", "parroquias": ["Zamora", "Cumbaratza"]},
+            {"nombre": "Yantzaza", "parroquias": ["Yantzaza", "El Limón"]}
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Insular",
+      "provincias": [
+        {
+          "nombre": "Galápagos",
+          "capital": "Puerto Baquerizo Moreno",
+          "cantones": [
+            {"nombre": "San Cristóbal", "parroquias": ["Puerto Baquerizo Moreno", "El Progreso"]},
+            {"nombre": "Santa Cruz", "parroquias": ["Puerto Ayora", "Bellavista"]},
+            {"nombre": "Isabela", "parroquias": ["Puerto Villamil", "Tomás de Berlanga"]}
+          ]
+        }
+      ]
+    }
+  ]
+}

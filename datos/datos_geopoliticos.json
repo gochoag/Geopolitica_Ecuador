@@ -1,0 +1,317 @@
+{
+  "puntos_geopoliticos":  [
+    {
+      "tipo": "Puerto Comercial",
+      "nombre": "Puerto de Guayaquil",
+      "ubicacion": { "lat": -2.2592, "lon": -79.9145 },
+      "descripcion": "Principal puerto del país, clave para el comercio exterior.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Puerto Comercial",
+      "nombre": "Puerto de Esmeraldas",
+      "ubicacion": { "lat": 0.9592, "lon": -79.65397 },
+      "descripcion": "Puerto multipropósito estratégico, cercano al Canal de Panamá (cercano a ciudad de Esmeraldas).",
+      "importancia": "Media"
+    },
+    {
+      "tipo": "Puerto Comercial",
+      "nombre": "Puerto Bolívar",
+      "ubicacion": { "lat": -3.3456, "lon": -79.9983 },
+      "descripcion": "Segundo puerto bananero del país, clave para exportaciones agrícolas.",
+      "importancia": "Media"
+    },
+    {
+      "tipo": "Refinería",
+      "nombre": "Refinería de Esmeraldas",
+      "ubicacion": { "lat": 0.9634, "lon": -79.6644 },
+      "descripcion": "Principal refinería de petróleo de Ecuador.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Extracción Petrolera",
+      "nombre": "Campos de Lago Agrio (Sucumbíos)",
+      "ubicacion": { "lat": 0.1, "lon": -76.8 },
+      "descripcion": "Zona histórica y estratégica de extracción petrolera en la Amazonía.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Extracción Petrolera",
+      "nombre": "Campo Sacha",
+      "ubicacion": { "lat": -0.3417, "lon": -77.1833 },
+      "descripcion": "Uno de los mayores y más antiguos campos petroleros con récord de producción.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Extracción Petrolera",
+      "nombre": "Campo Pungarayacu (Bloque 20)",
+      "ubicacion": { "lat": -0.7, "lon": -77.8 },
+      "descripcion": "Campo de crudo pesado con reservas gigantes y producción significativa.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Extracción Petrolera",
+      "nombre": "Bloque 43-ITT (Yasuní)",
+      "ubicacion": { "lat": -0.68, "lon": -76.43 },
+      "descripcion": "Bloque en reserva natural; en cierre progresivo tras referendo.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Centro de Poder Político",
+      "nombre": "Palacio de Carondelet",
+      "ubicacion": { "lat": -0.2201, "lon": -78.5135 },
+      "descripcion": "Sede del Gobierno de la República del Ecuador.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Extracción Minera",
+      "nombre": "Proyectos Mineros Mirador y Fruta del Norte",
+      "ubicacion": { "lat": -3.8823, "lon": -78.4907 },
+      "descripcion": "Proyectos de cobre y oro importantes para diversificación económica.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Extracción Minera",
+      "nombre": "Proyecto La Plata",
+      "ubicacion": { "lat": -0.1, "lon": -78.8 },
+      "descripcion": "Depósito masivo de sulfuros ricos en oro, en fase de consulta ambiental.",
+      "importancia": "Media"
+    },
+    {
+      "tipo": "Frontera Estratégica",
+      "nombre": "Puente Internacional de Rumichaca",
+      "ubicacion": { "lat": 0.8256, "lon": -77.6593 },
+      "descripcion": "Principal punto de control fronterizo con Colombia, de alto flujo comercial y migratorio.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Activo Estratégico",
+      "nombre": "Reserva Marina de Galápagos",
+      "ubicacion": { "lat": 0.0, "lon": -90.0 },
+      "descripcion": "Reserva natural con valor ecológico global y gran zona económica exclusiva.",
+      "importancia": "Extrema"
+    },
+    {
+      "tipo": "Infraestructura Aeroespacial / Militar",
+      "nombre": "Aeropuerto Internacional Eloy Alfaro (Base Aérea de Manta)",
+      "ubicacion": { "lat": -0.965, "lon": -80.705 },
+      "descripcion": "Infraestructura estratégica aérea y naval; hasta 2009 funcionó una base militar extranjera.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Estación Científica",
+      "nombre": "Base Pedro Vicente Maldonado (Antártida)",
+      "ubicacion": { "lat": -62.5, "lon": -59.7 },
+      "descripcion": "Estación antártica ecuatoriana en isla Greenwich, presencia estratégica en la Antártida.",
+      "importancia": "Media-Alta"
+    },
+    {
+      "tipo": "Infraestructura Energética",
+      "nombre": "Central Térmica Esmeraldas I",
+      "ubicacion": { "lat": 0.9167, "lon": -79.6667 },
+      "descripcion": "Central térmica a vapor de 130 MW, operativa desde 1982.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Infraestructura Energética",
+      "nombre": "Central Térmica Esmeraldas II",
+      "ubicacion": { "lat": 0.9167, "lon": -79.6667 },
+      "descripcion": "Central térmica de 96 MW operativa desde 2014.",
+      "importancia": "Alta"
+    },
+    {
+      "tipo": "Infraestructura Energética",
+      "nombre": "Central Hidroeléctrica Coca Codo Sinclair",
+      "ubicacion": { "lat": -0.1993, "lon": -77.6839 },
+      "descripcion": "Planta hidroeléctrica más grande del país (1 500 MW), entre Napo y Sucumbíos.",
+      "importancia": "Alta"
+    }
+  ],
+  "indicadores_seguridad": [
+    {
+      "provincia": "Guayas",
+      "indice_riesgo": 9,
+      "factores": [
+        "Delincuencia organizada",
+        "Narcotráfico",
+        "Conflicto de bandas",
+        "Control de rutas portuarias"
+      ]
+    },
+    {
+      "provincia": "Esmeraldas",
+      "indice_riesgo": 10,
+      "factores": [
+        "Disputas territoriales",
+        "Presencia de grupos armados irregulares",
+        "Narcotráfico",
+        "Control de la frontera"
+      ]
+    },
+    {
+      "provincia": "Manabí",
+      "indice_riesgo": 8,
+      "factores": [
+        "Delincuencia organizada",
+        "Puntos de desembarque de drogas"
+      ]
+    },
+    {
+      "provincia": "El Oro",
+      "indice_riesgo": 8,
+      "factores": [
+        "Narcotráfico",
+        "Contrabando",
+        "Actividad criminal en el puerto"
+      ]
+    },
+    {
+      "provincia": "Santo Domingo de los Tsáchilas",
+      "indice_riesgo": 8,
+      "factores": [
+        "Delincuencia común y organizada",
+        "Corredor de transporte de sustancias ilícitas"
+      ]
+    },
+    {
+      "provincia": "Sucumbíos",
+      "indice_riesgo": 10,
+      "factores": [
+        "Narcotráfico",
+        "Presencia de grupos armados en la frontera con Colombia"
+      ]
+    },
+    {
+      "provincia": "Pichincha",
+      "indice_riesgo": 7,
+      "factores": [
+        "Delincuencia común y organizada",
+        "Extorsión"
+      ]
+    },
+    {
+      "provincia": "Carchi",
+      "indice_riesgo": 8,
+      "factores": [
+        "Narcotráfico",
+        "Punto de migración irregular",
+        "Control de fronteras"
+      ]
+    },
+    {
+      "provincia": "Azuay",
+      "indice_riesgo": 4,
+      "factores": [
+        "Delincuencia común"
+      ]
+    },
+    {
+      "provincia": "Loja",
+      "indice_riesgo": 3,
+      "factores": [
+        "Bajo nivel de delincuencia"
+      ]
+    },
+    {
+      "provincia": "Galápagos",
+      "indice_riesgo": 2,
+      "factores": [
+        "Bajo nivel de delincuencia",
+        "Control marítimo"
+      ]
+    },
+    {
+      "provincia": "Napo",
+      "indice_riesgo": 6,
+      "factores": [
+        "Tráfico de drogas"
+      ]
+    },
+    {
+      "provincia": "Pastaza",
+      "indice_riesgo": 5,
+      "factores": [
+        "Conflictos por territorio"
+      ]
+    },
+    {
+      "provincia": "Morona Santiago",
+      "indice_riesgo": 4,
+      "factores": [
+        "Disputas por minería ilegal"
+      ]
+    },
+    {
+      "provincia": "Orellana",
+      "indice_riesgo": 7,
+      "factores": [
+        "Delincuencia organizada en torno a actividad petrolera"
+      ]
+    },
+    {
+      "provincia": "Zamora Chinchipe",
+      "indice_riesgo": 6,
+      "factores": [
+        "Conflictos por minería ilegal"
+      ]
+    },
+    {
+      "provincia": "Los Ríos",
+      "indice_riesgo": 7,
+      "factores": [
+        "Delincuencia organizada",
+        "Conflictos agrícolas"
+      ]
+    },
+    {
+      "provincia": "Cañar",
+      "indice_riesgo": 4,
+      "factores": [
+        "Delincuencia común"
+      ]
+    },
+    {
+      "provincia": "Chimborazo",
+      "indice_riesgo": 5,
+      "factores": [
+        "Delincuencia común"
+      ]
+    },
+    {
+      "provincia": "Cotopaxi",
+      "indice_riesgo": 5,
+      "factores": [
+        "Delincuencia común"
+      ]
+    },
+    {
+      "provincia": "Imbabura",
+      "indice_riesgo": 4,
+      "factores": [
+        "Delincuencia común"
+      ]
+    },
+    {
+      "provincia": "Tungurahua",
+      "indice_riesgo": 3,
+      "factores": [
+        "Delincuencia común"
+      ]
+    },
+    {
+      "provincia": "Bolívar",
+      "indice_riesgo": 2,
+      "factores": [
+        "Bajo nivel de delincuencia"
+      ]
+    },
+    {
+      "provincia": "Santa Elena",
+      "indice_riesgo": 5,
+      "factores": [
+        "Delincuencia común",
+        "Control de rutas"
+      ]
+    }
+  ]
+}
