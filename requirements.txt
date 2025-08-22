@@ -1,0 +1,16 @@
+# Aplicación de Geopolítica de Ecuador
+# Dependencias principales
+
+# Framework web
+streamlit>=1.28.0
+
+# Manipulación de datos
+pandas>=2.0.0
+
+# Visualización de mapas
+folium>=0.14.0
+streamlit-folium>=0.13.0
+branca>=0.6.0
+
+# Visualización de gráficos
+plotly>=5.15.0
